@@ -1,0 +1,87 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>اختبار المهارات التمريضية</title>
+<meta name="claude:search" content="Nursing skills multiple-choice quiz with Arabic and English feedback. Students pick IV fluids, ECG, cannulation or venous blood sampling and answer shuffled questions.">
+<style>
+:root{color-scheme:light;--bg:#eef5f4;--c:#fff;--t:#123;--a:#0b6e69;--g:#d5f2dc;--r:#fbdcdc;--l:#cbdcda;box-sizing:border-box;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f1b1b;--c:#182828;--t:#e6f0ef;--a:#5cc8bf;--g:#1d4a2c;--r:#57272a;--l:#31494a}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0f1b1b;--c:#182828;--t:#e6f0ef;--a:#5cc8bf;--g:#1d4a2c;--r:#57272a;--l:#31494a}
+body{margin:0;background:var(--bg);color:var(--t);font:16px/1.6 Tahoma,sans-serif}main{max-width:720px;margin:auto;padding:16px}
+h1{color:var(--a);font-size:1.4rem}button{font:inherit;color:var(--t);background:var(--c);border:1px solid var(--l);border-radius:10px;padding:10px 14px;cursor:pointer}
+.f button,.o button{display:block;width:100%;margin:8px 0;text-align:start}
+.q{background:var(--c);border-radius:14px;padding:14px;margin:14px 0}.o button{direction:ltr}.o button:disabled{cursor:default}
+.o .ok{background:var(--g)}.o .no{background:var(--r)}.lv{font-size:.8rem;color:var(--a);border:1px solid var(--a);border-radius:20px;padding:0 10px}
+.en{direction:ltr;text-align:left}.fb{border-top:1px solid var(--l);margin-top:8px}
+</style></head><body><main><h1>اختبار المهارات التمريضية</h1><div id="app"></div></main><script>
+const D=[["تحضير وإعطاء المحاليل الوريدية · IV Fluids",[
+[1,"The IV order on the MAR/CMAR is verified against:","The medical order","The nursing care plan","The pharmacy invoice","The bag wrapper","طابق الأمر مع الأمر الطبي ووضّح أي تعارض.","Match it with the medical order; clarify inconsistencies."],
+[1,"Before starting, which allergies should be asked about?","Medications, tape, antiseptics (and local anesthetic if used)","Food only","Pollen only","None","اسأل عن حساسية الأدوية واللاصق والمطهرات والمخدر الموضعي.","Ask about drugs, tape, antiseptics and local anesthetics."],
+[1,"The IV bag is inspected for:","Color, leaking and expiration date","Price and weight","Temperature only","Manufacturer only","افحص اللون والتسريب وتاريخ الانتهاء.","Check color, leaks and expiry."],
+[2,"The solution container label includes:","Patient name, solution type, additives, date and time","Nurse's phone number","Room temperature","Cannula price","يُكتب اسم المريض ونوع المحلول والإضافات والتاريخ والوقت، مع شريط زمني، بعد حساب معدل التدفق.","Calculate the rate, label the bag and apply a time strip."],
+[2,"The label on the tubing shows:","Day/date of the next set change","Drop factor only","Patient diagnosis","Flow of saline","يوضع على الأنبوب موعد التغيير القادم مع الحفاظ على التعقيم.","It shows the next change date; keep asepsis."],
+[2,"Before spiking the IV container, the clamp should be:","Closed","Fully open","Half open","Removed","أغلق المشبك قبل إدخال الإبرة الثاقبة.","Close the clamp first."],
+[2,"How is the spike inserted?","Twisting and pushing, without touching sterile ends","Pulling and shaking","Cutting the port","After wiping the spike on gauze","اقلب العبوة، أزل الأغطية، وأدخل بحركة لف ودفع دون لمس الأجزاء المعقمة.","Invert, uncap, twist and push; keep sterile."],
+[1,"The drip chamber should be filled:","At least halfway","Completely","Not at all","One drop","علّق العبوة واضغط الحجرة حتى النصف على الأقل.","Fill at least half."],
+[2,"Priming the tubing aims to:","Remove all air bubbles","Warm the fluid","Sterilize the vein","Measure the pressure","املأ كامل الأنبوب حتى تختفي الفقاعات، ثم أغلق المشبك وأعد الغطاء، واتبع تعليمات المضخة.","Prime fully, clamp, recap; follow pump instructions."],
+[2,"Venous access patency is checked, after cleansing, using:","A syringe with 3 mL normal saline","10 mL air","5 mL dextrose 50%","Alcohol flush","نظّف المنفذ ثم تأكد من سلوكيته بـ3 مل محلول ملحي.","Cleanse, then flush with 3 mL saline."],
+[3,"After connecting the set, you should:","Loop the tubing and anchor it with non-allergenic tape, then remove gloves","Leave tubing hanging freely","Tape over the drip chamber","Remove the securement device","اعمل حلقة وثبّتها قرب الموقع، ثم افتح المشبك واضبط المعدل بعدّ القطرات أو المضخة.","Loop and tape, then open and set the rate."],
+[3,"Flow rate and site are rechecked:","After 30 minutes, then at least hourly","Only at the end","Every 8 hours","After 2 hours, then daily","راقب التسرب خارج الوريد واسأل عن الألم.","Check infiltration and pain at 30 min, then hourly."],
+[2,"A securement device is applied:","If not already in place, per policy, with patient explanation","Never","Only for children","Instead of a dressing always","اشرح للمريض أهميته وحماية الموقع.","Explain its purpose and site protection."],
+[1,"The final steps include:","Comfortable position, bed lowered, hand hygiene, documentation","Raising the bed high","Leaving equipment at bedside","Discarding the chart","أزل المعدات وأرح المريض واخفض السرير ونظّف يديك ووثّق.","Tidy, position, lower bed, hand hygiene, document."]]],
+["تخطيط القلب · ECG",[
+[1,"The first step in obtaining an ECG is:","Verify the order in the medical record","Attach electrodes","Press AUTO","Shave the chest","ابدأ بالتحقق من الأمر، ثم اجمع المعدات ونظّف يديك وعرّف المريض.","Verify, gather, hand hygiene, identify."],
+[1,"What should the patient be told?","It records heart activity, no current enters the body, takes about 5 minutes","It sends a mild shock","It takes one hour","It can never be repeated","وفّر الخصوصية واشرح أنه قد يُعاد، واسأل عن حساسية اللاصق.","Give privacy, explain, ask about adhesive allergy."],
+[1,"Correct patient position:","Supine, arms at sides","Prone","Standing","Left lateral","استلقاء على الظهر وسط السرير، مع رفع الرأس للراحة، وكشف الأطراف وتغطية مناسبة.","Supine in bed center; drape; raise head if needed."],
+[2,"Where is the machine and bed set?","Machine near bed and plugged in; bed at elbow height","Machine outside room; bed lowest","Machine on the patient; bed flat on floor","Battery removed; bed highest","قرّب الجهاز وصِله بالكهرباء وارفع السرير لمستوى المرفق.","Plug in nearby; bed at elbow height."],
+[3,"For a shivering patient or a narrow bed:","Place hands under the buttocks","Ask to cross arms","Press feet on footboard","Hold breath for 5 minutes","يقلل ذلك توتر العضلات، ويجب ألا تلمس القدمان نهاية السرير.","Reduces tension; feet off the footboard."],
+[2,"Best electrode sites and skin preparation:","Flat fleshy areas; clip (don't shave) hair; wash and dry","Over bones; shave","Over large muscles; oil the skin","Any area; no drying","تجنب العظام والعضلات، وفي البتر استخدم الجذمة.","Avoid bone and muscle; use the stump if amputated."],
+[2,"Limb lead colors (RA, LA, RL, LL):","White, black, green, red","Red, white, black, green","Black, white, red, green","Green, red, white, black","الأبيض RA، الأسود LA، الأخضر RL، الأحمر LL، ووصلة الأرجل متجهة للأعلى.","White RA, black LA, green RL, red LL; leg tabs point up."],
+[2,"Position of V1 and V2:","4th intercostal space, right and left sternal borders","2nd space, both midclavicular lines","5th space, midaxillary","4th space, left and right axilla","V1 يمين القص وV2 يساره.","V1 right, V2 left of sternum."],
+[2,"Position of V4:","5th intercostal space, left midclavicular line","4th space, left sternal border","5th space, midaxillary","6th space, right midclavicular","V3 في منتصف المسافة بين V2 وV4.","V3 lies halfway between V2 and V4."],
+[3,"V5 and V6 are located:","V5 anterior axillary, V6 midaxillary, level with V4","V5 midaxillary, V6 posterior axillary","Both in the 4th space","V5 sternal, V6 clavicular","نفس مستوى V4، وأقطاب V تكون غالباً بنية، ويجب أن تكون الأجزاء المعدنية نظيفة.","Level with V4; keep metal parts clean."],
+[2,"Standard paper speed and voltage:","25 mm/s, full voltage","25 m/s, half","50 cm/s, full","10 mm/s, quarter","الصحيح 25 ملم/ث (الملف كتب m خطأً)، وأدخل بيانات المريض.","25 mm/s (the sheet's “m” is a typo); enter patient ID."],
+[1,"During recording the patient should:","Relax, breathe normally, lie still and not talk","Talk continuously","Move limbs","Cough","ثم اضغط AUTO وراقب جودة التتبع؛ تُسجل 12 اتجاهاً، كل 3 معاً.","Press AUTO; 12 leads, 3 at a time."],
+[3,"If the waveform extends beyond the paper:","Use half-standardization, repeat, and note it on the strip","Cut the strip","Double the voltage","Ignore it","يجب تدوين التعديل لأنه يؤثر على التفسير.","Note it: it affects interpretation."],
+[2,"After recording:","Remove and discard electrodes, clean residue, reposition, clean machine, label ECG","Leave electrodes for a week","Reuse disposable electrodes","Label only with room number","اكتب الاسم وتاريخ الميلاد والموقع والوقت والأعراض، واخفض السرير، وانزع الوقاية ونظّف يديك.","Label name, DOB, location, time, symptoms; remove PPE, hand hygiene."]]],
+["تركيب الكانيولا · Cannulation",[
+[1,"Which is NOT a listed purpose of cannulation?","Measuring height","IV fluids and medications","Parenteral nutrition","Blood transfusion","الأغراض: سوائل وأدوية، تغذية وريدية، نقل دم، فحوص تشخيصية وغيرها.","Fluids, drugs, nutrition, blood, diagnostics."],
+[2,"Assessment includes:","Vein and limb, cannula size, general condition and purpose","Height only","Diet history only","Visitors","قيّم الوريد والطرف وحدد المقاس وحالة المريض.","Assess vein, size, condition, purpose."],
+[1,"Which belongs to cannulation equipment?","Cannula, tourniquet, swab, dressing, gloves, saline, syringe, sharps box","Scalpel and sutures","Urinary catheter","ECG paper","ثم نظافة اليدين والقفازات وتعريف المريض والشرح والخصوصية.","Then hygiene, gloves, ID, explain, privacy."],
+[2,"Tourniquet distance and maximum time:","10–15 cm above the site; 2 minutes","2 cm; 10 minutes","30 cm; 5 minutes","At the site; 3 minutes","لا يتجاوز دقيقتين، ويُفك أثناء تحضير الموقع ثم يُعاد.","Max 2 min; release during prep, then reapply."],
+[2,"Preferred vein:","Straight, long, stable; start distally","Tortuous and mobile","Proximal first always","Over an injured hand","تحسس الأوردة واختر يداً سليمة جيدة الدوران.","Palpate; healthy limb; distal to proximal."],
+[2,"Skin cleaning (critical point):","Alcohol, circular from center outward, let dry","Outward to center, wipe dry","Water only","Back and forth, puncture while wet","نقطة حرجة.","Critical point: center outward, air-dry."],
+[3,"After reapplying the tourniquet you check:","Distal pulse, then open and inspect the sterile cannula","Blood pressure in other arm","Temperature","Pupils","وجود النبض يعني أن الشريان غير مغلق، وفحص الكانيولا نقطة حرجة.","Confirm distal pulse; inspect cannula (critical)."],
+[3,"Vein anchoring is done:","Thumb 4–5 cm distal, stretching against insertion direction","Above the site, pushing toward it","On the needle","Not needed","ويُطلب من المريض إرخاء يده.","Stretch distally; patient relaxes hand."],
+[2,"Insertion technique:","Warn patient, bevel up, 10–30°, then lower until nearly parallel","Bevel down at 90°","45–60° without warning","Bevel sideways at 5 cm depth","الزاوية حسب عمق الوريد، ثم الدخول بحركة سريعة.","Angle depends on depth; enter quickly."],
+[2,"After flashback you:","Advance about 0.6 cm, then slide catheter off the needle","Remove cannula at once","Inject air","Push needle fully in","ظهور الدم يعني دخول الوريد.","Flashback confirms entry."],
+[3,"Which is forbidden?","Reinserting the needle into the plastic catheter","Sliding catheter into vein","Removing tourniquet","Applying pressure above site","قد يقطع القسطرة ويسبب صمّة.","It may shear the catheter and cause embolism."],
+[3,"Correct sequence after advancing the catheter:","Release tourniquet, press above site, remove needle, cap, flush","Remove needle, flush, then release tourniquet","Flush, then release, then press","Secure, then remove needle","اغسل بـ2–3 مل ماء مقطر أو محلول ملحي (يفضّل الملحي).","Flush 2–3 mL; saline is preferred."],
+[1,"Final steps:","Remove gloves, secure, date/time, wash hands, comfort, return equipment, document","Leave unlabeled","Keep tourniquet on","Reuse the needle","ثبّت بلاصق أو ضماد واكتب التاريخ والوقت ووثّق.","Secure, label, document."]]],
+["سحب عينة دم وريدي · Blood Sample",[
+[1,"Before collection, check:","Ordered tests and any special preparation","Visiting hours","Diet preference","Discharge date","ثم اجمع المعدات وتحقق من تواريخ الصلاحية: محقنة، رباط، شاش، لاصق، حاوية حادة، كيس حيوي، أنابيب.","Gather supplies and check expiry dates."],
+[2,"Needle and antiseptic listed:","22 gauge or less; 70% alcohol","14 gauge; water","16 gauge only; saline","Any; iodine only","حسب نص الملف؛ والمقاس الشائع 20–22.","As on the sheet; 20–22G is usual."],
+[1,"When identifying and explaining to the patient:","Allow questions and reassure only minimum blood is taken","Avoid explaining","Say it never hurts","Ask them to stand","نظّف يديك والبس الوقاية وعرّف المريض.","Hygiene, PPE, identify, reassure."],
+[2,"The specimen label includes:","Name, ID, time, route, collector","Name only","Bed number only","Blood pressure","طابقه مع هوية المريض حسب سياسة المؤسسة.","Match with patient ID per policy."],
+[1,"Preparation of the area:","Privacy, good light, trash nearby, comfortable position, bed at elbow height","Dim light","Door open","Patient standing","جلوس أو استلقاء.","Sitting or lying."],
+[2,"Most used veins:","Median cubital, basilic, cephalic","Jugular, femoral, portal","Saphenous only","Radial artery, ulnar artery","إغلاق القبضة يبرزها، ويُراعى تفضيل المريض.","A fist helps; consider patient preference."],
+[3,"Which site is acceptable?","Below an IV line","Above an IV line","Mastectomy-side arm","Arm with a fistula","تجنب الندبات والحروق والورم الدموي وجهة استئصال الثدي والكانيولا أو الناسور أو الطعم.","Avoid scars, burns, hematoma, mastectomy side, cannula, fistula, graft."],
+[2,"After a transfusion, wait:","10–15 minutes","No time","24 hours","2 days","حسب الملف 10–15 دقيقة.","Per the sheet: 10–15 minutes."],
+[3,"Tourniquet rules for blood sampling:","3–4 inches above, max 1 minute; reapply after 2 minutes if used for vein selection","1 inch, max 5 minutes","10 inches, 3 minutes","At the site, no limit","لاحظ: دقيقة هنا مقابل دقيقتين في ملف الكانيولا.","1 minute here vs 2 in the cannula sheet."],
+[2,"Cleaning the puncture site:","Outward spiral (about 2 inches), dry, don't touch again","Inward spiral, blow dry","Touch to recheck","Puncture while wet","نقطة حرجة.","Critical point."],
+[2,"Puncture technique:","Bevel up, skin taut with thumb below, in line with vein, about 30°","Bevel down, 90°","Skin loose, 60°","Thumb on the site","ضع إبرة مغطاة على المحقنة ثم انزع الغطاء، وادخل بسرعة.","Attach capped needle, uncap, enter swiftly."],
+[3,"Safe order after drawing blood slowly:","Release tourniquet, then withdraw needle and apply pressure","Withdraw needle, then release","Invert arm, then withdraw","Apply bandage, then release","فك الرباط قبل سحب الإبرة (ترتيب الخطوتين 17–18 في الملف مربك).","Release before withdrawal; steps 17–18 are misleading."],
+[2,"Pressure and dressing:","At least 2 minutes, then fresh bandage","10 seconds","No pressure","Massage the site","اضغط حتى يتوقف النزف.","Press until bleeding stops."],
+[3,"Filling tubes per this checklist:","Inject slowly through the stopper; invert additive tubes 5–8 times","Inject forcefully","Shake vigorously","Wait an hour","يمنع التحلل والتخثر. الأكثر أماناً استخدام جهاز نقل (transfer device).","Prevents hemolysis and clots; a transfer device is safer."],
+[1,"Disposal of syringe and needle:","As one unit into a sharps container","Recap and bin","Separate by hand","Biohazard bag","لا تفصلهما، ثم أرح المريض وارفع حاجز السرير وانزع القفازات ونظّف يديك.","Never separate; then position, side rail, hygiene."],
+[2,"Final specimen handling:","Label, biohazard bag, check hematoma, send immediately, document","Keep at bedside","Always refrigerate","Send unlabeled","إن تأخر النقل فاسأل المختبر عن ملاءمة التبريد.","If delayed, ask the lab about refrigeration."]]]];
+const app=document.getElementById('app'),L=['','سهل','متوسط','صعب'];
+const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const el=(tag,text,cls,parent)=>{const e=document.createElement(tag);e.textContent=text;e.className=cls||'';parent.append(e);return e};
+function home(){app.innerHTML='';const f=el('div','','f',app);el('p','اختر الملف:','',f);D.forEach(d=>el('button',d[0]+' ('+d[1].length+' سؤالاً)','',f).onclick=()=>quiz(d))}
+function quiz(d){app.innerHTML='';el('button','→ الملفات','',app).onclick=home;el('h2',d[0],'',app);
+mix(d[1]).forEach((x,n)=>{const[lv,q,right,w1,w2,w3,ar,en]=x,c=el('div','','q',app);el('span',L[lv],'lv',c);el('p',(n+1)+'. '+q,'en',c);const o=el('div','','o',c);
+mix([right,w1,w2,w3]).forEach(t=>el('button',t,'',o).onclick=e=>{const good=t===right;[...o.children].forEach(b=>{b.disabled=true;if(b.textContent===right)b.className='ok'});if(!good)e.target.className='no';
+const f=el('div','','fb',c);f.setAttribute('aria-live','polite');el('p',(good?'✅ إجابة صحيحة. ':'❌ إجابة غير صحيحة. ')+ar,'',f);el('p',(good?'Correct. ':'Incorrect. ')+en,'en',f)})});
+el('button','🔄 إعادة المحاولة (خلط جديد)','',app).onclick=()=>{quiz(d);scrollTo(0,0)};scrollTo(0,0)}
+home();
+</script></body></html>
